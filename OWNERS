@@ -1,8 +1,10 @@
 reviewers:
+- rosa-services-focaccia
 - bmeng
 - srep-functional-team-hulk
 
 approvers:
+- rosa-services-focaccia
 - tkong-redhat
 - TheUndeadKing
 - chamalabey
